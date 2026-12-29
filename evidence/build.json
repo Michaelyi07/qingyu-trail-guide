@@ -1,0 +1,15 @@
+{
+  "SOURCES.md": "78363aaa6d441180b715694269eac50678be3a025d947a0d0e6fa05090ddb74e",
+  "brief.md": "b488ddec8d27413963853bc7fbfa07d8ba23709d309396ae573d55004b557853",
+  "inputs/FIELD.md": "02ddbc4f663ea214bd522f71b8d27aa90d4c85bde6370e2dde53c12424d3c2e5",
+  "inputs/survey.json": "9c785a5c9aee40b6e6aec988ef3b26bb0011c717fd6dc11b0d6a8afc83b63854",
+  "inputs/terrain.svg": "7281171c1df6c9c212d26db7873bca40eac2bee837268b1d5f2c11b1ae444517",
+  "reference/app.js": "8af8a7cc16a1b7f90368f92b42d96c12b728dd3217e00e93ad4ce29cb3937c9b",
+  "reference/index.html": "d11336b6e215d5c1adc193b5ebfd9aa561de0697f2fe48a2649814343d792c16",
+  "reference/keyframes.md": "497f4776400e5b07a9d8900885e87794c82e0ce9fbb4ec78ac1a0cfdaba5297d",
+  "reference/routes.svg": "a9d0c7f9f76592df2ab60175588a5eece329aded8a5108855b52d3276141ff27",
+  "reference/serve.mjs": "4fac89d222ed7a335f81f3225083e2fd6a22f6317c15187e658d63e404f858c8",
+  "reference/style.css": "77b26c35b46f6ff5654e573e4e4c7454fe04dc614d4283bdd991c015384ca9ca",
+  "rubric.md": "051e131cdb08f1820c3def68f8b2caa9ca32a9fb0f97348fb163625826e8117d",
+  "verify.py": "8e9d41485ccd31454f5b43488dc1da8c8349fca7c0d26611d37251cf7df4695b"
+}

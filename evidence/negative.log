@@ -1,0 +1,16 @@
+python -B -X utf8 -u verify.py evidence/negative <Chromium> --wrong
+2026-12-29T15:31:50.985876+08:00 Windows 10 10.0.19045 3.13.3 1.59.0 12.3.0
+node serve.mjs v22.23.1
+Chromium 161.0.8219.4 external DNS disabled / loopback and local files only
+M C ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']] target ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']]
+access flag '含台阶 · 不适合轮椅' target '含台阶 · 不适合轮椅'
+dash end ['0', '0']
+trace completed True target True
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+ridge closed 1 target 1
+dash end ['0', '0']
+trace completed True target True
+intentional wrong detour '950 m' target '951 m'
+NEGATIVE DETECTED intentional wrong detour
+exit=1

@@ -1,0 +1,89 @@
+python -B -X utf8 -u verify.py evidence/pass <Chromium> 
+2026-12-29T15:31:40.938022+08:00 Windows 10 10.0.19045 3.13.3 1.59.0 12.3.0
+node serve.mjs v22.23.1
+Chromium 161.0.8219.4 external DNS disabled / loopback and local files only
+M C ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']] target ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']]
+access flag '含台阶 · 不适合轮椅' target '含台阶 · 不适合轮椅'
+dash end ['0', '0']
+trace completed True target True
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+ridge closed 1 target 1
+dash end ['0', '0']
+trace completed True target True
+source d pine 'M111 421 C180 411 139 334 211 351 S239 274 305 270' target 'M111 421 C180 411 139 334 211 351 S239 274 305 270'
+source d ridge 'M305 270 C351 251 324 171 403 197 S476 115 535 144 Q591 168 643 119' target 'M305 270 C351 251 324 171 403 197 S476 115 535 144 Q591 168 643 119'
+source d bend 'M305 270 C343 325 391 249 445 297 S577 307 551 256 S673 233 643 119' target 'M305 270 C343 325 391 249 445 297 S577 307 551 256 S673 233 643 119'
+source d bird 'M305 270 Q321 381 404 372 T509 419 Q543 452 587 438' target 'M305 270 Q321 381 404 372 T509 419 Q543 452 587 438'
+position A 'translate(111 421)' target 'translate(111 421)'
+position B 'translate(305 270)' target 'translate(305 270)'
+position C 'translate(643 119)' target 'translate(643 119)'
+position D 'translate(587 438)' target 'translate(587 438)'
+keyboard 'nodeA' target 'nodeA'
+M A ['A\u3000松门入口', '240 m', '0 m', '—', [], 'nodeA', 0, []] target ['A\u3000松门入口', '240 m', '0 m', '—', [], 'nodeA', 0, []]
+access flag '全程无障碍通行' target '全程无障碍通行'
+labels [['松门入口', 22, True], ['杉林岔口', 22, True], ['望湖台', 22, False], ['栖鸟亭', 22.000030517578125, True]]
+selected label visible True target True
+keyboard 'nodeB' target 'nodeB'
+M B ['B\u3000杉林岔口', '254 m', '350 m', '+4.0%', ['pine'], 'nodeB', 0, ['松针径\u3000350 m']] target ['B\u3000杉林岔口', '254 m', '350 m', '+4.0%', ['pine'], 'nodeB', 0, ['松针径\u3000350 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+labels [['松门入口', 22, True], ['杉林岔口', 22, True], ['望湖台', 22, True], ['栖鸟亭', 22, True]]
+selected label visible True target True
+keyboard 'nodeC' target 'nodeC'
+M C ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']] target ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']]
+access flag '含台阶 · 不适合轮椅' target '含台阶 · 不适合轮椅'
+labels [['松门入口', 22, True], ['杉林岔口', 22, True], ['望湖台', 22, True], ['栖鸟亭', 22, True]]
+selected label visible True target True
+keyboard 'nodeD' target 'nodeD'
+M D ['D\u3000栖鸟亭', '248 m', '760 m', '-1.5%', ['pine', 'bird'], 'nodeD', 0, ['松针径\u3000350 m', '林下径\u3000410 m']] target ['D\u3000栖鸟亭', '248 m', '760 m', '-1.5%', ['pine', 'bird'], 'nodeD', 0, ['松针径\u3000350 m', '林下径\u3000410 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+labels [['松门入口', 22, True], ['杉林岔口', 22, True], ['望湖台', 22, False], ['栖鸟亭', 22.000030517578125, True]]
+selected label visible True target True
+M C ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']] target ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']]
+access flag '含台阶 · 不适合轮椅' target '含台阶 · 不适合轮椅'
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+both restrictions on 2 target 2
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+M C ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']] target ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']]
+access flag '含台阶 · 不适合轮椅' target '含台阶 · 不适合轮椅'
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+no stale trace True target True
+M D ['D\u3000栖鸟亭', '248 m', '760 m', '-1.5%', ['pine', 'bird'], 'nodeD', 0, ['松针径\u3000350 m', '林下径\u3000410 m']] target ['D\u3000栖鸟亭', '248 m', '760 m', '-1.5%', ['pine', 'bird'], 'nodeD', 0, ['松针径\u3000350 m', '林下径\u3000410 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+zoom '160%' target '160%'
+labels [['松门入口', 36, False], ['杉林岔口', 36, False], ['望湖台', 36, True], ['栖鸟亭', 36, False]]
+selected label visible True target True
+dash end ['0', '0']
+trace completed True target True
+zoom out '140%' target '140%'
+M C ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']] target ['C\u3000望湖台', '278 m', '830 m', '+5.0%', ['pine', 'ridge'], 'nodeC', 0, ['松针径\u3000350 m', '石阶岭\u3000480 m']]
+access flag '含台阶 · 不适合轮椅' target '含台阶 · 不适合轮椅'
+reset ['100%', 0] target ['100%', 0]
+labels [['松门入口', 17, True], ['杉林岔口', 17, True], ['望湖台', 17, False], ['栖鸟亭', 17, False]]
+selected label visible True target True
+labels [['松门入口', 17, False], ['杉林岔口', 17, True], ['望湖台', 17, False], ['栖鸟亭', 17, False]]
+selected label visible True target True
+labels [['松门入口', 17, False], ['杉林岔口', 17, False], ['望湖台', 17, True], ['栖鸟亭', 17, True]]
+selected label visible True target True
+labels [['松门入口', 17, False], ['杉林岔口', 17, False], ['望湖台', 17, False], ['栖鸟亭', 17, True]]
+selected label visible True target True
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+dash end ['0', '0']
+trace completed True target True
+no motion '0' target '0'
+M C ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']] target ['C\u3000望湖台', '278 m', '950 m', '+4.0%', ['pine', 'bend'], 'nodeC', 0, ['松针径\u3000350 m', '缓坡支线\u3000600 m']]
+access flag '全程无障碍通行' target '全程无障碍通行'
+correct distance '950 m' target '950 m'
+network / runtime errors [] target []
+PASS
+exit=0
